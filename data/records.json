@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-04T15:35:23.587830Z",
+  "fetched_at": "2026-12-05T16:01:33.707513Z",
   "source": "Franklin County Auditor GIS",
   "date_range": {
-    "from": "11/27/2026",
-    "to": "12/04/2026"
+    "from": "11/28/2026",
+    "to": "12/05/2026"
   },
-  "total": 588,
-  "with_address": 588,
+  "total": 738,
+  "with_address": 738,
   "records": [
     {
       "doc_num": "230-002385",
@@ -53,6 +53,110 @@
       "mail_state": "OH",
       "mail_zip": "43223",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=140-004261&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
+      "doc_num": "010-079036",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "CAPGROW TRS LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "SYLVAN AVE WESTGATE PARK",
+      "prop_address": "254 - 256 S SYLVAN AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "320 W OHIO ST STE 650 CHICAGO IL 60654-7816",
+      "mail_city": "Chicago",
+      "mail_state": "IL",
+      "mail_zip": "60654",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-079036&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
+      "doc_num": "010-077245",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "CAPGROW TRS LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "176 N WESTMOOR AVE NORTHVIEW ON HILLTOP",
+      "prop_address": "176 N WESTMOOR AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "320 W OHIO ST STE 650 CHICAGO IL 60654-7816",
+      "mail_city": "Chicago",
+      "mail_state": "IL",
+      "mail_zip": "60654",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-077245&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
+      "doc_num": "010-065594",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "CAPGROW TRS LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "HALDY AVE S 1/2 COLUMBIA PARK ANNEX",
+      "prop_address": "N HALDY AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "320 W OHIO ST STE 650 CHICAGO IL 60654-7816",
+      "mail_city": "Chicago",
+      "mail_state": "IL",
+      "mail_zip": "60654",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-065594&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
+      "doc_num": "010-065595",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "CAPGROW TRS LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "HALDY AVE COLUMBIA PARK ANNEX",
+      "prop_address": "202 N HALDY AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "320 W OHIO ST STE 650 CHICAGO IL 60654-7816",
+      "mail_city": "Chicago",
+      "mail_state": "IL",
+      "mail_zip": "60654",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-065595&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "LLC / corp owner",
@@ -165,6 +269,58 @@
       "score": 93
     },
     {
+      "doc_num": "512-346973",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "TCG OCP ROHR II HOLDINGS LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "LOCKBOURNE RD R22T4S3-4-5",
+      "prop_address": "LOCKBOURNE RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43137",
+      "mail_address": "15 BROAD ST STE 200 BOSTON MA 02109-3827",
+      "mail_city": "Boston",
+      "mail_state": "MA",
+      "mail_zip": "02109",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=512-346973&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
+      "doc_num": "512-346972",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "TCG OCP ROHR II HOLDINGS LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "6100 LOCKBOURNE RD R22 T4 S3-4-5 LOT 35",
+      "prop_address": "6100 LOCKBOURNE RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43137",
+      "mail_address": "15 BROAD ST STE 200 BOSTON MA 02109-3827",
+      "mail_city": "Boston",
+      "mail_state": "MA",
+      "mail_zip": "02109",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=512-346972&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
       "doc_num": "184-001977",
       "doc_type": "TAX_DEED",
       "filed": "12/03/2026",
@@ -183,6 +339,32 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=184-001977&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
+      "doc_num": "184-000096",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "19 SOUTH HIGH STREET LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "OHIO RIVER SURVEY         R20 T15 1/4S30           ",
+      "prop_address": "17 - 19 S HIGH ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43110",
+      "mail_address": "1213 OAKWOOD LN WESTERVILLE OH 43081-1997",
+      "mail_city": "Westerville",
+      "mail_state": "OH",
+      "mail_zip": "43081",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=184-000096&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "LLC / corp owner",
@@ -243,6 +425,32 @@
       "score": 93
     },
     {
+      "doc_num": "010-032316",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "HEIRS SOLUTIONS LLC; FOOTES ANGELA M, ET. AL.",
+      "grantee": "",
+      "amount": "",
+      "legal": "-181 S OHIO AVE ROSE HILL",
+      "prop_address": "1181 S OHIO AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43206",
+      "mail_address": "1181 S OHIO AVE COLUMBUS OH 43206-3037",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43206",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-032316&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
       "doc_num": "010-028377",
       "doc_type": "TAX_DEED",
       "filed": "11/30/2026",
@@ -269,32 +477,6 @@
       "score": 93
     },
     {
-      "doc_num": "010-027656",
-      "doc_type": "TAX_DEED",
-      "filed": "12/02/2026",
-      "cat": "tax_distress",
-      "cat_label": "Possible Tax Deed ($0 / $100)",
-      "owner": "RONK REAL ESTATE GROUP LLC",
-      "grantee": "",
-      "amount": "",
-      "legal": "412 ENGLER ST             CONSTANS LTS 1-6 & PT ALS",
-      "prop_address": "415 E MOUND ST",
-      "prop_city": "Columbus",
-      "prop_state": "OH",
-      "prop_zip": "43215",
-      "mail_address": "3756 AGLER RD STE 300 COLUMBUS OH 43219-3605",
-      "mail_city": "Columbus",
-      "mail_state": "OH",
-      "mail_zip": "43219",
-      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-027656&UseSearch=no",
-      "flags": [
-        "Possible tax deed",
-        "LLC / corp owner",
-        "New this week"
-      ],
-      "score": 93
-    },
-    {
       "doc_num": "010-064090",
       "doc_type": "TAX_DEED",
       "filed": "12/02/2026",
@@ -308,10 +490,10 @@
       "prop_city": "Columbus",
       "prop_state": "OH",
       "prop_zip": "43206",
-      "mail_address": "2114 ENGLISH TURN DR GROVE CITY OH 43123-8326",
-      "mail_city": "Grove City",
+      "mail_address": "5590 QUAIL HOLLOW WAY WESTERVILLE OH 43082-8178",
+      "mail_city": "Westerville",
       "mail_state": "OH",
-      "mail_zip": "43123",
+      "mail_zip": "43082",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-064090&UseSearch=no",
       "flags": [
         "Possible tax deed",
@@ -425,6 +607,32 @@
       "score": 93
     },
     {
+      "doc_num": "560-285029",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "NABYEM LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "1405 CEDAR RAPIDS DRIVE VILLAGE AT HILLIARD RUN",
+      "prop_address": "1405 CEDAR RAPIDS DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43228",
+      "mail_address": "1405 CEDAR RAPIDS DR COLUMBUS OH 43228-8944",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43228",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=560-285029&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
       "doc_num": "146-346990",
       "doc_type": "TAX_DEED",
       "filed": "12/02/2026",
@@ -529,6 +737,32 @@
       "score": 93
     },
     {
+      "doc_num": "010-062560",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "1567-69 GLENN AVE LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "1567-1569 GLENN AVE GLADDINGTON HTS",
+      "prop_address": "1567 - 1569 GLENN AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43212",
+      "mail_address": "2230 FOREST HILL DR ONTARIO OH 44903-8595",
+      "mail_city": "Ontario",
+      "mail_state": "OH",
+      "mail_zip": "44903",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-062560&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
       "doc_num": "010-055484",
       "doc_type": "TAX_DEED",
       "filed": "11/30/2026",
@@ -573,6 +807,84 @@
       "mail_state": "OH",
       "mail_zip": "43220",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=070-004437&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
+      "doc_num": "050-009925",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "WE VII CENTRAL PARK LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "CEMETERY ROAD             CENTRAL PARK-HILLIARD OH ",
+      "prop_address": "3931 - 3939 TRUEMAN BL",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "94 S 13TH ST PITTSBURGH PA 15203-1254",
+      "mail_city": "Pittsburgh",
+      "mail_state": "PA",
+      "mail_zip": "15203",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-009925&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
+      "doc_num": "050-010517",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "WE VII CENTRAL PARK LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "HILLIARD-CEMETERY RD      VMS 547                  ",
+      "prop_address": "TRUEMAN BL",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "94 S 13TH ST PITTSBURGH PA 15203-1254",
+      "mail_city": "Pittsburgh",
+      "mail_state": "PA",
+      "mail_zip": "15203",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-010517&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 93
+    },
+    {
+      "doc_num": "050-010535",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "WE VII CENTRAL PARK LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "CEMETERY RD               BLUE CRYSTAL ACRES       ",
+      "prop_address": "3931 - 3939 TRUEMAN BL",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "94 S 13TH ST PITTSBURGH PA 15203-1254",
+      "mail_city": "Pittsburgh",
+      "mail_state": "PA",
+      "mail_zip": "15203",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-010535&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "LLC / corp owner",
@@ -1519,7 +1831,7 @@
     {
       "doc_num": "053-001031",
       "doc_type": "TAX_DEED",
-      "filed": "12/03/2026",
+      "filed": "12/04/2026",
       "cat": "tax_distress",
       "cat_label": "Possible Tax Deed ($0 / $100)",
       "owner": "MI HOMES OF CENTRAL OHIO LLC",
@@ -1541,6 +1853,32 @@
         "New this week"
       ],
       "score": 90
+    },
+    {
+      "doc_num": "512-346974",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "TCG OCP ROHR II HOLDINGS LLC",
+      "grantee": "",
+      "amount": "",
+      "legal": "LOCKBOURNE RD R22T4S3-4-5",
+      "prop_address": "",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43137",
+      "mail_address": "15 BROAD ST STE 200 BOSTON MA 02109-3827",
+      "mail_city": "Boston",
+      "mail_state": "MA",
+      "mail_zip": "02109",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=512-346974&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 88
     },
     {
       "doc_num": "230-002699",
@@ -1768,6 +2106,56 @@
       "score": 83
     },
     {
+      "doc_num": "040-000773",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "MARINANGELI EMILY MARIE",
+      "grantee": "",
+      "amount": "",
+      "legal": "GROVE CITY PIKE LOT 150",
+      "prop_address": "GROVE CITY RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43123",
+      "mail_address": "3520 GRANT AVE GROVE CITY OH 43123-2517",
+      "mail_city": "Grove City",
+      "mail_state": "OH",
+      "mail_zip": "43123",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-000773&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "040-000774",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "MARINANGELI EMILY MARIE",
+      "grantee": "",
+      "amount": "",
+      "legal": "GROVE CITY PIKE LOT 151",
+      "prop_address": "GROVE CITY RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43123",
+      "mail_address": "3520 GRANT AVE GROVE CITY OH 43123-2517",
+      "mail_city": "Grove City",
+      "mail_state": "OH",
+      "mail_zip": "43123",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-000774&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "570-243913",
       "doc_type": "TAX_DEED",
       "filed": "12/02/2026",
@@ -1786,6 +2174,31 @@
       "mail_state": "OH",
       "mail_zip": "43123",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=570-243913&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "040-003951",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "SLYH BRENDA S",
+      "grantee": "",
+      "amount": "",
+      "legal": "2566 VERNAL DRIVE BROOK PK 125",
+      "prop_address": "2566 VERNAL DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43123",
+      "mail_address": "2566 VERNAL DR GROVE CITY OH 43123-2447",
+      "mail_city": "Grove City",
+      "mail_state": "OH",
+      "mail_zip": "43123",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-003951&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -1918,6 +2331,31 @@
       "score": 83
     },
     {
+      "doc_num": "240-004679",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "CASPER MICKEY; RUTHERFORD SHARLENE",
+      "grantee": "",
+      "amount": "",
+      "legal": "S MURRAY HILL RD LINCOLN VILLAGE S",
+      "prop_address": "438 S MURRAY HILL RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43228",
+      "mail_address": "438 S MURRAY HILL RD COLUMBUS OH 43228-1950",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43228",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=240-004679&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "010-122148",
       "doc_type": "TAX_DEED",
       "filed": "12/02/2026",
@@ -1936,6 +2374,31 @@
       "mail_state": "OH",
       "mail_zip": "43228",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-122148&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "570-220779",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "ADAMS ERNEST M; ADAMS MELVINA E",
+      "grantee": "",
+      "amount": "",
+      "legal": "CLEARVIEW MEADOWS SECTION 1",
+      "prop_address": "1281 RIEGELWOOD LN",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "1281 RIEGELWOOD LN COLUMBUS OH 43204-1791",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43204",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=570-220779&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -1968,6 +2431,31 @@
       "score": 83
     },
     {
+      "doc_num": "010-135171",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "STAIR TAMMY D",
+      "grantee": "",
+      "amount": "",
+      "legal": "NICHOLAS AVE BROOKSHIRE S",
+      "prop_address": "2811 NICHOLAS AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-135171&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "010-132306",
       "doc_type": "TAX_DEED",
       "filed": "11/30/2026",
@@ -1986,6 +2474,56 @@
       "mail_state": "OH",
       "mail_zip": "43220",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-132306&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-069329",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "MOORE STEVE",
+      "grantee": "",
+      "amount": "",
+      "legal": "EDWIN ST PLEASANT HOME SITES",
+      "prop_address": "583 EDWIN ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43223",
+      "mail_address": "583 EDWIN ST COLUMBUS OH 43223-1801",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43223",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-069329&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-069330",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "MOORE STEVE",
+      "grantee": "",
+      "amount": "",
+      "legal": "EDWIN ST PLEASANT HOME SITES",
+      "prop_address": "583 EDWIN ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43223",
+      "mail_address": "583 EDWIN ST COLUMBUS OH 43223-1801",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43223",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-069330&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -2261,31 +2799,6 @@
       "mail_state": "CA",
       "mail_zip": "91768",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-124351&UseSearch=no",
-      "flags": [
-        "Possible tax deed",
-        "New this week"
-      ],
-      "score": 83
-    },
-    {
-      "doc_num": "530-251117",
-      "doc_type": "TAX_DEED",
-      "filed": "11/30/2026",
-      "cat": "tax_distress",
-      "cat_label": "Possible Tax Deed ($0 / $100)",
-      "owner": "MOFFETT CHARLES L",
-      "grantee": "",
-      "amount": "",
-      "legal": "EASTRISE DRIVE WALNUT CROSSING SECTION 3",
-      "prop_address": "3885 EASTRISE DR",
-      "prop_city": "Columbus",
-      "prop_state": "OH",
-      "prop_zip": "43125",
-      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
-      "mail_city": "Coppell",
-      "mail_state": "TX",
-      "mail_zip": "75019",
-      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=530-251117&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -2693,6 +3206,56 @@
       "score": 83
     },
     {
+      "doc_num": "010-080849",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "BROWN MICHELLE A",
+      "grantee": "",
+      "amount": "",
+      "legal": "1009 GEERS AVENUE DRIVING PARK",
+      "prop_address": "1009 GEERS AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43206",
+      "mail_address": "1009 GEERS AVE COLUMBUS OH 43206-1829",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43206",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-080849&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-137304",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "STEVENS-HAIRSTON SANDRA K TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "EASTHAVEN DR GLENBROOK",
+      "prop_address": "2079 EASTHAVEN DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43232",
+      "mail_address": "2079 EASTHAVEN DR COLUMBUS OH 43232-3811",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43232",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-137304&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "010-182556",
       "doc_type": "TAX_DEED",
       "filed": "12/01/2026",
@@ -2743,6 +3306,31 @@
       "score": 83
     },
     {
+      "doc_num": "010-022047",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "HARPER KATHYRN E",
+      "grantee": "",
+      "amount": "",
+      "legal": "1636 FRANKLIN AVE THOMAS MILLERS HEIRS",
+      "prop_address": "1636 FRANKLIN AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43205",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-022047&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "020-004494",
       "doc_type": "TAX_DEED",
       "filed": "12/02/2026",
@@ -2761,6 +3349,31 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=020-004494&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-091243",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "JONES MICHAEL A",
+      "grantee": "",
+      "amount": "",
+      "legal": "EX 1FT SS BEXLEY ANNEX LOT 51",
+      "prop_address": "850 S BROADLEIGH RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43209",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-091243&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -3068,6 +3681,56 @@
       "score": 83
     },
     {
+      "doc_num": "050-004432",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "MCDOWELL JASON GLEN TTEE; MCDOWELL JENNIFER M TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "5634 SANDBROOK LANE BROOKFIELD VILLAGE",
+      "prop_address": "5634 SANDBROOK LN",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-004432&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "050-006502",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "WOODWARD JAMES A TTEE; WOODWARD ANGELA C TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "HYDE PARK AT HILLIARD SECTION 2",
+      "prop_address": "5481 HYDE PARK DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-006502&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "050-001288",
       "doc_type": "TAX_DEED",
       "filed": "12/02/2026",
@@ -3086,6 +3749,31 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-001288&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "050-009695",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "BROWNFIELD LYDIA TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "DORSET GLEN CONDOMINIUM",
+      "prop_address": "3952 DARBY PARK RD 3",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-009695&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -3136,6 +3824,31 @@
       "mail_state": "CA",
       "mail_zip": "91768",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-009826&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "070-002079",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "DAVIS GARY THOMAS TTEE; KEARNS-DAVIS PATRICIA TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "2212-14-16 CVNTRY RD UPPER ARLINGTON",
+      "prop_address": "2212 - 2216 COVENTRY RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43221",
+      "mail_address": "3805 N HIGH ST STE 100 COLUMBUS OH 43214-3539",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43214",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=070-002079&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -3236,6 +3949,31 @@
       "mail_state": "OH",
       "mail_zip": "43026",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-002600&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "200-000682",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "SOULE DONALD W",
+      "grantee": "",
+      "amount": "",
+      "legal": "3900 DUBLIN RD 1.57 ACRES",
+      "prop_address": "3949 RIVERVIEW DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43221",
+      "mail_address": "3949 RIVERVIEW DR COLUMBUS OH 43221-4911",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43221",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=200-000682&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -3568,6 +4306,31 @@
       "score": 83
     },
     {
+      "doc_num": "610-199067",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "MEARA JOSEPH F TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "DURNESS CT STILSON VIL SEC 1",
+      "prop_address": "1309 DURNESS CT",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43235",
+      "mail_address": "1309 DURNESS CT COLUMBUS OH 43235-2191",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43235",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=610-199067&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "590-173285",
       "doc_type": "TAX_DEED",
       "filed": "11/30/2026",
@@ -3668,6 +4431,31 @@
       "score": 83
     },
     {
+      "doc_num": "610-169315",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "CANNELL JOSEPH R",
+      "grantee": "",
+      "amount": "",
+      "legal": "BLUFFWAY DR THE BLUFFS NO 4",
+      "prop_address": "923 - 925 BLUFFWAY DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43235",
+      "mail_address": "923 BLUFFWAY DR COLUMBUS OH 43235-1778",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43235",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=610-169315&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "010-021807",
       "doc_type": "TAX_DEED",
       "filed": "11/30/2026",
@@ -3736,6 +4524,31 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-042468&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-029244",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "BYRD RALEIGH HEMINGWAY TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "199TO207 E 6TH AVE H KAISER HRS",
+      "prop_address": "199 E SIXTH AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43201",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-029244&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -3868,6 +4681,56 @@
       "score": 83
     },
     {
+      "doc_num": "010-265751",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "JONES MICHAEL A",
+      "grantee": "",
+      "amount": "",
+      "legal": "VILLAGE AT EASTERN GLEN S-F HOMES CONDO 4TH AMD",
+      "prop_address": "1856 VILLAGE RIDGE LN 44",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43219",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-265751&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-062806",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "DAVIS GARY THOMAS TTEE; KEARNS-DAVIS PATRICIA TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "3032-4 INDIANOLA AVE INDIANOLA HIGHLANDS",
+      "prop_address": "3032 - 3034 INDIANOLA AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43202",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-062806&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "010-053936",
       "doc_type": "TAX_DEED",
       "filed": "12/03/2026",
@@ -3993,6 +4856,131 @@
       "score": 83
     },
     {
+      "doc_num": "010-107090",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "GIOFFRE JOSEPH V III; VENYS CHRISTINA C",
+      "grantee": "",
+      "amount": "",
+      "legal": "OAKLAWN ST KENMORE KNOLLS2",
+      "prop_address": "3469 OAKLAWN ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43224",
+      "mail_address": "1813 E COOKE RD COLUMBUS OH 43224-2224",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43224",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-107090&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-015775",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "BANK OF AMERICA NA TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "LENAPPE DR INDIAN SPRINGS AMD",
+      "prop_address": "N LENAPPE DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43214",
+      "mail_address": "400 LENAPPE DR COLUMBUS OH 43214-3170",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43214",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-015775&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-040360",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "BANK OF AMERICA NA TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "LENAPPE ST INDIAN SPRINGS AMD",
+      "prop_address": "N LENAPPE DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43214",
+      "mail_address": "400 LENAPPE DR COLUMBUS OH 43214-3170",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43214",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-040360&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-062336",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "BANK OF AMERICA NA TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "400 LENAPPE DR INDIAN SPRINGS",
+      "prop_address": "400 N LENAPPE DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43214",
+      "mail_address": "400 LENAPPE DR COLUMBUS OH 43214-3170",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43214",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-062336&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-084448",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "BANK OF AMERICA NA TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "LENAPPE DR INDIAN SPRINGS AMD",
+      "prop_address": "N LENAPPE DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43214",
+      "mail_address": "400 LENAPPE DR COLUMBUS OH 43214-3170",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43214",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-084448&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "010-081995",
       "doc_type": "TAX_DEED",
       "filed": "11/30/2026",
@@ -4111,6 +5099,31 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=025-006905&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-125526",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "MORKEL MARIA F; CASTILLO TRIVINO JUAN FELIPE",
+      "grantee": "",
+      "amount": "",
+      "legal": "FORESTVIEW DR LAUREL CANYON",
+      "prop_address": "5890 FORESTVIEW DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43213",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-125526&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -4268,6 +5281,31 @@
       "score": 83
     },
     {
+      "doc_num": "170-003589",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "SISBARRO BRADLEY S",
+      "grantee": "",
+      "amount": "",
+      "legal": "7561 SCHNEIDER WAY FIELDSTONE SECTION 3",
+      "prop_address": "7561 SCHNEIDER WY",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43004",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=170-003589&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "171-001444",
       "doc_type": "TAX_DEED",
       "filed": "11/30/2026",
@@ -4370,10 +5408,10 @@
     {
       "doc_num": "010-278678",
       "doc_type": "TAX_DEED",
-      "filed": "12/01/2026",
+      "filed": "12/04/2026",
       "cat": "tax_distress",
       "cat_label": "Possible Tax Deed ($0 / $100)",
-      "owner": "STOHRER ALBERT P",
+      "owner": "STOHRER KATHLEEN R TTEE; STOHRER ALBERT P TTEE",
       "grantee": "",
       "amount": "",
       "legal": "RAVINES AT BROADVIEW CONDOMINIUM",
@@ -4386,6 +5424,31 @@
       "mail_state": "OH",
       "mail_zip": "43230",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-278678&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "170-002568",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "ECKSTEIN MICHAEL; ECKSTEIN REBECA",
+      "grantee": "",
+      "amount": "",
+      "legal": "SKELTON COURT JEFFERSON ESTATES",
+      "prop_address": "8320 SKELTON CT",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43004",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=170-002568&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -4411,6 +5474,31 @@
       "mail_state": "CA",
       "mail_zip": "91768",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=170-004114&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "220-001012",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "CITY OF NEW ALBANY OHIO",
+      "grantee": "",
+      "amount": "",
+      "legal": "MORSE RD 10.0 ACRES",
+      "prop_address": "7650 MORSE RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43054",
+      "mail_address": "1293 TERRACE PARK DR COLUMBUS OH 43235-6702",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43235",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=220-001012&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -4461,6 +5549,31 @@
       "mail_state": "OH",
       "mail_zip": "43229",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-130092&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "010-150704",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "RICE MARK M TTEE; RICE DEBORAH G TTEE",
+      "grantee": "",
+      "amount": "",
+      "legal": "TORCHWOOD LP E FOREST PARK E SEC 8",
+      "prop_address": "5369 E TORCHWOOD LP",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43229",
+      "mail_address": "5369 TORCHWOOD LOOP E COLUMBUS OH 43229-4605",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43229",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-150704&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -4718,6 +5831,31 @@
       "score": 83
     },
     {
+      "doc_num": "080-001491",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "BURGHY RANDY J; BURGHY JENNIFER MARIE",
+      "grantee": "",
+      "amount": "",
+      "legal": "CENTRAL AVE WESTERVILLE PARK",
+      "prop_address": "195 CENTRAL AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43081",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=080-001491&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
       "doc_num": "080-011437",
       "doc_type": "TAX_DEED",
       "filed": "12/02/2026",
@@ -4761,6 +5899,56 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=080-000978&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "080-003151",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "SIMONDS HANNAH; SIMONDS MARK",
+      "grantee": "",
+      "amount": "",
+      "legal": "ILLINOIS AVE LEHY ACRES 1",
+      "prop_address": "391 SENECA AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43081",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=080-003151&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "080-009627",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "DVORAK LINDA SPRING",
+      "grantee": "",
+      "amount": "",
+      "legal": "DENMAN COURT MCVAY WOODS",
+      "prop_address": "1025 DENMAN CT",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43081",
+      "mail_address": "1025 DENMAN CT WESTERVILLE OH 43081-4552",
+      "mail_city": "Westerville",
+      "mail_state": "OH",
+      "mail_zip": "43081",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=080-009627&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -4836,6 +6024,31 @@
       "mail_state": "OH",
       "mail_zip": "43081",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=080-003021&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 83
+    },
+    {
+      "doc_num": "080-005733",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "POPEL ANDREW S",
+      "grantee": "",
+      "amount": "",
+      "legal": "COLLEGE AVE SPRING GROVE PHASE 2",
+      "prop_address": "1027 E COLLEGE AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43081",
+      "mail_address": "1027 E COLLEGE AVE WESTERVILLE OH 43081-2563",
+      "mail_city": "Westerville",
+      "mail_state": "OH",
+      "mail_zip": "43081",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=080-005733&UseSearch=no",
       "flags": [
         "Possible tax deed",
         "New this week"
@@ -5093,6 +6306,31 @@
       "score": 83
     },
     {
+      "doc_num": "010-344798",
+      "doc_type": "TAX_DEED",
+      "filed": "12/04/2026",
+      "cat": "tax_distress",
+      "cat_label": "Possible Tax Deed ($0 / $100)",
+      "owner": "SHAW JAY M",
+      "grantee": "",
+      "amount": "",
+      "legal": "PARK TOWERS CONDOMINIUM 11TH AMD",
+      "prop_address": "1620 E BROAD ST 1107",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43203",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-344798&UseSearch=no",
+      "flags": [
+        "Possible tax deed",
+        "New this week"
+      ],
+      "score": 80
+    },
+    {
       "doc_num": "170-004083",
       "doc_type": "TAX_DEED",
       "filed": "12/01/2026",
@@ -5268,6 +6506,81 @@
       "score": 73
     },
     {
+      "doc_num": "010-111281",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "JAPA ALEXANDRA BARBARITA PASATO",
+      "grantee": "",
+      "amount": "30000.00",
+      "legal": "N ALGONQUIN AVE ACRES .414",
+      "prop_address": "228 N ALGONQUIN AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "2640 DIBBLEE AVE COLUMBUS OH 43204-3482",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43204",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-111281&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 73
+    },
+    {
+      "doc_num": "010-018355",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "JUST RIGHT PROPERTIES MANAGEMENT LLC",
+      "grantee": "",
+      "amount": "43000.00",
+      "legal": "1876 SO 4TH ST 25 FT S E OF",
+      "prop_address": "1876 S FOURTH ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "PO BOX 7660 COLUMBUS OH 43207-0660",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43207",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-018355&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 73
+    },
+    {
+      "doc_num": "010-058074",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "BALL BOBBY L; BALL ANGEL M",
+      "grantee": "",
+      "amount": "17000.00",
+      "legal": "437 HOSACK ST CL&LC MERION",
+      "prop_address": "437 HOSACK ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "437 HOSACK ST COLUMBUS OH 43207-2533",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43207",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-058074&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 73
+    },
+    {
       "doc_num": "010-039876",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/03/2026",
@@ -5288,6 +6601,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-039876&UseSearch=no",
       "flags": [
         "No homestead exemption",
+        "New this week"
+      ],
+      "score": 73
+    },
+    {
+      "doc_num": "010-043696",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "DAWSON MELETHA; JETER MONIQUE, ET. AL.",
+      "grantee": "",
+      "amount": "25339.00",
+      "legal": "835 BERKELEY SCARLETT",
+      "prop_address": "835 BERKELEY RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43205",
+      "mail_address": "835 BERKELEY RD COLUMBUS OH 43205-2902",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43205",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-043696&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
         "New this week"
       ],
       "score": 73
@@ -5361,6 +6699,31 @@
       "mail_state": "OH",
       "mail_zip": "43236",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-011320&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 73
+    },
+    {
+      "doc_num": "010-063557",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "ALCAUTER ANITA; SUAREZ J SERGIO",
+      "grantee": "",
+      "amount": "25000.00",
+      "legal": "1326 MINNESOTA AVE LINDEN",
+      "prop_address": "1326 MINNESOTA AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43211",
+      "mail_address": "3540 E FULTON ST COLUMBUS OH 43227-1125",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43227",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-063557&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
         "New this week"
@@ -5543,6 +6906,31 @@
       "score": 63
     },
     {
+      "doc_num": "040-005921",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "ANDREW ALICE",
+      "grantee": "",
+      "amount": "409950.00",
+      "legal": "6191 SENECA WAY INDIAN TRAILS SEC #4",
+      "prop_address": "1619 TUSCARORA DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43123",
+      "mail_address": "9117 RIDGELINE DR REYNOLDSBURG OH 43068-9474",
+      "mail_city": "Reynoldsburg",
+      "mail_state": "OH",
+      "mail_zip": "43068",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-005921&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "040-011463",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/02/2026",
@@ -5688,6 +7076,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-015286&UseSearch=no",
       "flags": [
         "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "040-002102",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "JVR PROPERTY SOLUTIONS LLC",
+      "grantee": "",
+      "amount": "75000.00",
+      "legal": "3019-025 ACORN COURT STONER SUBDIVISION 4",
+      "prop_address": "ACORN CT",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43123",
+      "mail_address": "6791 DUBLIN CENTER DR DUBLIN OH 43017-2072",
+      "mail_city": "Dublin",
+      "mail_state": "OH",
+      "mail_zip": "43017",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-002102&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 63
@@ -6018,6 +7431,31 @@
       "score": 63
     },
     {
+      "doc_num": "040-001698",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "PARISEY DOMINIC; COLLINS SAMANTHA",
+      "grantee": "",
+      "amount": "303500.00",
+      "legal": "2815 BROOKPARK CR BROOKGROVE 178",
+      "prop_address": "2815 BROOKPARK CR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43123",
+      "mail_address": "2506 BRISTOL RD COLUMBUS OH 43221-1101",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43221",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-001698&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "040-002584",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/02/2026",
@@ -6138,6 +7576,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-004112&UseSearch=no",
       "flags": [
         "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "040-004744",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "ELLISON PAUL",
+      "grantee": "",
+      "amount": "309000.00",
+      "legal": "2265 PARK RIDGE DR PARK RIDGE PLAT NO 4",
+      "prop_address": "2265 PARK RIDGE DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43123",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-004744&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
         "New this week"
       ],
       "score": 63
@@ -6543,6 +8006,56 @@
       "score": 63
     },
     {
+      "doc_num": "240-003874",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "VANIV INVESTMENTS LLC",
+      "grantee": "",
+      "amount": "160100.00",
+      "legal": "N MURRAY HILL RD LINCOLN VILLAGE 734",
+      "prop_address": "4810 BEACON HILL RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43228",
+      "mail_address": "4810 BEACON HILL RD COLUMBUS OH 43228-1202",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43228",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=240-003874&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "240-005920",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "OSBORNE SANDRA KAY",
+      "grantee": "",
+      "amount": "80000.00",
+      "legal": "GLENFORD VILL CONDMN UNIT 3-H BLDG 7",
+      "prop_address": "4696 S TARRYTON CT UNIT 3-H",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43228",
+      "mail_address": "3017 SHADY KNOLL LN HILLIARD OH 43026-7718",
+      "mail_city": "Hilliard",
+      "mail_state": "OH",
+      "mail_zip": "43026",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=240-005920&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-269806",
       "doc_type": "RENTAL",
       "filed": "12/01/2026",
@@ -6793,6 +8306,56 @@
       "score": 63
     },
     {
+      "doc_num": "140-000909",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "LEGACY OHIO HOMES LLC",
+      "grantee": "",
+      "amount": "105000.00",
+      "legal": "1690 LAUREL AVE GIBSON PARK PL",
+      "prop_address": "1690 LAUREL AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43223",
+      "mail_address": "1690 LAUREL AVE COLUMBUS OH 43223-2822",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43223",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=140-000909&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-117086",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "ZHANG MIN",
+      "grantee": "",
+      "amount": "255000.00",
+      "legal": "VAUGHN ST ROBERT C MCALLISTER",
+      "prop_address": "1973 - 1977 S VAUGHN ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43223",
+      "mail_address": "1255 BELLFLOWER AVE COLUMBUS OH 43204-2229",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43204",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-117086&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "140-003905",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/01/2026",
@@ -6968,6 +8531,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-000900",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "ADLS LEGACY HOLDINGS LLC",
+      "grantee": "",
+      "amount": "81250.00",
+      "legal": "207 S RICHARDSON AVE LANDSCAPE",
+      "prop_address": "207 S RICHARDSON AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "207 S RICHARDSON AVE COLUMBUS OH 43204-3243",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43204",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-000900&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-012587",
       "doc_type": "RENTAL",
       "filed": "11/30/2026",
@@ -6993,6 +8581,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-033099",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "BASTEDO JOHN; PICACHO-BASTEDO PATRICK",
+      "grantee": "",
+      "amount": "230000.00",
+      "legal": "107 S WARREN AVE ALL 468&S1/2 OF 469",
+      "prop_address": "107 S WARREN AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-033099&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-004512",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/01/2026",
@@ -7013,6 +8626,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-004512&UseSearch=no",
       "flags": [
         "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-024657",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "D1 REAL ESTATE LLC",
+      "grantee": "",
+      "amount": "81119.00",
+      "legal": "75 WHEATLAND AVE 32FT NS ONGS",
+      "prop_address": "75 WHEATLAND AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43204",
+      "mail_address": "75 S WHEATLAND AVE COLUMBUS OH 43204-3267",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43204",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-024657&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 63
@@ -7063,6 +8701,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-028360&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-053622",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "AHMAD WAQAS",
+      "grantee": "",
+      "amount": "115100.00",
+      "legal": "927-9 W RICH ST MARTINS WESTERN",
+      "prop_address": "927 - 929 W RICH ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43222",
+      "mail_address": "4725 REIGER AVE DALLAS TX 75246-1254",
+      "mail_city": "Dallas",
+      "mail_state": "TX",
+      "mail_zip": "75246",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-053622&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
         "New this week"
       ],
       "score": 63
@@ -7138,6 +8801,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-035851&UseSearch=no",
       "flags": [
         "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "150-002514",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "OLDAKER KYLE",
+      "grantee": "",
+      "amount": "97500.00",
+      "legal": "113 BUCKEYE CR STEEPLECHASE GARDENS",
+      "prop_address": "113 BUCKEYE CR 13",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43217",
+      "mail_address": "9785 MONTERAY DR PLAIN CITY OH 43064-8738",
+      "mail_city": "Plain City",
+      "mail_state": "OH",
+      "mail_zip": "43064",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=150-002514&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
         "New this week"
       ],
       "score": 63
@@ -7293,6 +8981,31 @@
       "score": 63
     },
     {
+      "doc_num": "185-000359",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "PARRISH TERRI S",
+      "grantee": "",
+      "amount": "205670.00",
+      "legal": "WEST ST ALL LOT 4 & 10 FT SS LOT 3",
+      "prop_address": "193 WEST ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43125",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=185-000359&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "185-000609",
       "doc_type": "ABSENTEE",
       "filed": "11/30/2026",
@@ -7443,6 +9156,31 @@
       "score": 63
     },
     {
+      "doc_num": "184-000621",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "IULIANELLI SHELLEY; IULIANELLI DANNY",
+      "grantee": "",
+      "amount": "256000.00",
+      "legal": "KRAMER ST KATHRYN MILLERS 31",
+      "prop_address": "63 KRAMER ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43110",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=184-000621&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "490-237279",
       "doc_type": "ABSENTEE",
       "filed": "12/03/2026",
@@ -7486,6 +9224,56 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=490-252751&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "490-267446",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "SANTOS DANIEL DIAZ; VIGOA THALIA OLIVA",
+      "grantee": "",
+      "amount": "310000.00",
+      "legal": "CANAL HIGHLANDS BLVD CANAL CROSSING SECTION 2",
+      "prop_address": "7483 CANAL HIGHLANDS BL",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43110",
+      "mail_address": "7483 CANAL HIGHLANDS BLVD CANAL WINCHESTER OH 43110-8088",
+      "mail_city": "Canal Winchester",
+      "mail_state": "OH",
+      "mail_zip": "43110",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=490-267446&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "490-267465",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "CARSON NOLAN",
+      "grantee": "",
+      "amount": "294400.00",
+      "legal": "HEMRICH DRIVE CANAL CROSSING SECTION 2",
+      "prop_address": "7512 HEMRICH DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43110",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=490-267465&UseSearch=no",
       "flags": [
         "Out-of-state owner",
         "New this week"
@@ -7543,6 +9331,81 @@
       "score": 63
     },
     {
+      "doc_num": "010-143245",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "BORGEMENKE SARAH; BORGEMENKE TENNYSON DOUGLAS",
+      "grantee": "",
+      "amount": "250000.00",
+      "legal": "OHIO AVE SOUTHERN PINES 7",
+      "prop_address": "3701 OHIO AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "3701 S OHIO AVE COLUMBUS OH 43207-4264",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43207",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-143245&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-155897",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "WEAVER MICAH ANHTONY",
+      "grantee": "",
+      "amount": "235000.00",
+      "legal": "CLABBER ROAD SOUTHERN PINES SEC",
+      "prop_address": "4007 CLABBER RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-155897&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "510-176384",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "PUCKETT PATTY",
+      "grantee": "",
+      "amount": "205000.00",
+      "legal": "ESTHER DR TOWN GREEN",
+      "prop_address": "1054 ESTHER DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "4728 BERGER RD GROVEPORT OH 43125-9720",
+      "mail_city": "Groveport",
+      "mail_state": "OH",
+      "mail_zip": "43125",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=510-176384&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "510-176393",
       "doc_type": "ABSENTEE",
       "filed": "12/03/2026",
@@ -7568,6 +9431,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-119529",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "KURPITA NATALIE; KURPITA BOGDAN",
+      "grantee": "",
+      "amount": "121000.00",
+      "legal": "CLAUDE DR SCIOTO VILLAGE",
+      "prop_address": "2779 CLAUDE DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "PO BOX 121 GROVEPORT OH 43125-0121",
+      "mail_city": "Groveport",
+      "mail_state": "OH",
+      "mail_zip": "43125",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-119529&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-119564",
       "doc_type": "RENTAL",
       "filed": "11/30/2026",
@@ -7588,6 +9476,81 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-119564&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-001103",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "LUNA'S LANDING LLC",
+      "grantee": "",
+      "amount": "130000.00",
+      "legal": "1830-32 BUCHER ST LINTON & MCLARREN'S",
+      "prop_address": "1830 - 1832 BUCHER ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "PO BOX 7660 COLUMBUS OH 43207-0660",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43207",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-001103&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-009621",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "RMO FAMILY HOLDINGS LLC",
+      "grantee": "",
+      "amount": "165000.00",
+      "legal": "1827 S 5TH ST LINTON & MCLARREN'S",
+      "prop_address": "1827 S FIFTH ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "PO BOX 7660 COLUMBUS OH 43207-0660",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43207",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-009621&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-026001",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "LUNA'S LANDING LLC",
+      "grantee": "",
+      "amount": "163000.00",
+      "legal": "1826-8 BUCHER LINTON & MCLARREN'S",
+      "prop_address": "1826 - 1828 BUCHER ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "PO BOX 7660 COLUMBUS OH 43207-0660",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43207",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-026001&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 63
@@ -7638,6 +9601,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-130904&UseSearch=no",
       "flags": [
         "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-111797",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "COGS ULTD LLC",
+      "grantee": "",
+      "amount": "50000.00",
+      "legal": "INNIS AVE DELLBOURNE",
+      "prop_address": "1237 INNIS AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-111797&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 63
@@ -7738,6 +9726,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=530-170800&UseSearch=no",
       "flags": [
         "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "530-251117",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "MORROW ADVISORY LLC",
+      "grantee": "",
+      "amount": "185000.00",
+      "legal": "EASTRISE DRIVE WALNUT CROSSING SECTION 3",
+      "prop_address": "3885 EASTRISE DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43125",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=530-251117&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 63
@@ -8043,6 +10056,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-032327",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "BERN ROBERT LEE; PARK HYO JUNG",
+      "grantee": "",
+      "amount": "307500.00",
+      "legal": "ROSE HILL LOT 67",
+      "prop_address": "1150 - 1152 OHIO AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43206",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-032327&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-080908",
       "doc_type": "LLC_CORP",
       "filed": "12/02/2026",
@@ -8061,6 +10099,31 @@
       "mail_state": "OH",
       "mail_zip": "43206",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-080908&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-087966",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "KP HOMES LLC",
+      "grantee": "",
+      "amount": "148000.00",
+      "legal": ".225 ACRE SURVEY LOT 1 2",
+      "prop_address": "1326 DESHLER AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43206",
+      "mail_address": "945 GARDEN RD COLUMBUS OH 43224-1043",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43224",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-087966&UseSearch=no",
       "flags": [
         "LLC / corp owner",
         "New this week"
@@ -8168,6 +10231,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-053171",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "MILLSTONE THIRD STREET LLC",
+      "grantee": "",
+      "amount": "1026666.00",
+      "legal": "601 S 3RD ST 37.80FT FRTX27.80FT RR NS OF",
+      "prop_address": "601 S THIRD ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43206",
+      "mail_address": "3908 SPYGLASS HILL LN MIDDLEBURG FL 32068-9116",
+      "mail_city": "Middleburg",
+      "mail_state": "FL",
+      "mail_zip": "32068",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-053171&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-281583",
       "doc_type": "ABSENTEE",
       "filed": "12/02/2026",
@@ -8211,6 +10299,56 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-231777&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-027656",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "BALLANTYNE FAMILY LLC",
+      "grantee": "",
+      "amount": "1620000.00",
+      "legal": "412 ENGLER ST             CONSTANS LTS 1-6 & PT ALS",
+      "prop_address": "415 E MOUND ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43215",
+      "mail_address": "3756 AGLER RD STE 300 COLUMBUS OH 43219-3605",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43219",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-027656&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-013944",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "KAZIMI NADEEN NUMAN",
+      "grantee": "",
+      "amount": "94500.00",
+      "legal": "697 KELTON AVE KENTS",
+      "prop_address": "697 KELTON AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43205",
+      "mail_address": "425 S FINANCIAL PL STE 2000 CHICAGO IL 60605-1000",
+      "mail_city": "Chicago",
+      "mail_state": "IL",
+      "mail_zip": "60605",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-013944&UseSearch=no",
       "flags": [
         "Out-of-state owner",
         "New this week"
@@ -8263,6 +10401,56 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-053626&UseSearch=no",
       "flags": [
         "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-038187",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "READY SET CLOSE LLC",
+      "grantee": "",
+      "amount": "92000.00",
+      "legal": "OHIO PLACE LOT 40",
+      "prop_address": "69 - 71 CHAMPION AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43205",
+      "mail_address": "69 S CHAMPION AVE COLUMBUS OH 43205-1431",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43205",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-038187&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-128949",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "CUNNINGHAM FIELD N",
+      "grantee": "",
+      "amount": "133800.00",
+      "legal": "PAGE RD MILLBROOK",
+      "prop_address": "1663 PAGE RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43207",
+      "mail_address": "6370 LOWRIDGE DR CANAL WINCHESTER OH 43110-9576",
+      "mail_city": "Canal Winchester",
+      "mail_state": "OH",
+      "mail_zip": "43110",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-128949&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
         "New this week"
       ],
       "score": 63
@@ -8493,6 +10681,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-099225",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "FIGUEROA ACEVEDO IVAN L",
+      "grantee": "",
+      "amount": "205000.00",
+      "legal": "BEECHWOOD AVE ACRES .306",
+      "prop_address": "1075 BEECHWOOD RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43227",
+      "mail_address": "1075 BEECHWOOD RD COLUMBUS OH 43227-1211",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43227",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-099225&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-099687",
       "doc_type": "ABSENTEE",
       "filed": "12/03/2026",
@@ -8513,6 +10726,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-099687&UseSearch=no",
       "flags": [
         "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "090-007535",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "SMOKETALK INC",
+      "grantee": "",
+      "amount": "130000.00",
+      "legal": "3856 KENARD CT ROBINWOOD PL AMD",
+      "prop_address": "3856 KENARD CT",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43213",
+      "mail_address": "6200 TAYLOR RD BLACKLICK OH 43004-9604",
+      "mail_city": "Blacklick",
+      "mail_state": "OH",
+      "mail_zip": "43004",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=090-007535&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 63
@@ -8588,6 +10826,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-095762&UseSearch=no",
       "flags": [
         "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-089249",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "MCCLARY ASHLIE; SANDERS ZACHARY",
+      "grantee": "",
+      "amount": "102000.00",
+      "legal": "WEYANT AVE LINCOLN PARK",
+      "prop_address": "494 S WEYANT AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43213",
+      "mail_address": "16220 N SCOTTSDALE RD STE 650 SCOTTSDALE AZ 85254-1806",
+      "mail_city": "Scottsdale",
+      "mail_state": "AZ",
+      "mail_zip": "85254",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-089249&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
         "New this week"
       ],
       "score": 63
@@ -8768,6 +11031,31 @@
       "score": 63
     },
     {
+      "doc_num": "180-004560",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "FLORES FELIX FERNANDO",
+      "grantee": "",
+      "amount": "220000.00",
+      "legal": "ELDORA DR RESUB PART BLACKLICK",
+      "prop_address": "3174 LATONIA RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43232",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=180-004560&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "530-228190",
       "doc_type": "NO_HOMESTEAD",
       "filed": "11/30/2026",
@@ -8818,6 +11106,31 @@
       "score": 63
     },
     {
+      "doc_num": "530-297739",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "KHANAL MOYESH",
+      "grantee": "",
+      "amount": "394000.00",
+      "legal": "VILLAGE AT ABBIE TRAILS SECTION 7",
+      "prop_address": "3758 WINDING PATH DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43110",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=530-297739&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "530-177921",
       "doc_type": "RENTAL",
       "filed": "12/02/2026",
@@ -8838,6 +11151,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=530-177921&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-119925",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "BREWSTER LEON",
+      "grantee": "",
+      "amount": "175000.00",
+      "legal": "VILARDO LANE BERWICK MANOR 3",
+      "prop_address": "1634 VILARDO LN",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43227",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-119925&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
         "New this week"
       ],
       "score": 63
@@ -8993,6 +11331,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-121294",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "DURR JUANITA",
+      "grantee": "",
+      "amount": "195900.00",
+      "legal": "STRIEBEL RD PINECREST 2",
+      "prop_address": "1162 STRIEBEL RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43227",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-121294&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-100205",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/03/2026",
@@ -9038,6 +11401,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=090-001535&UseSearch=no",
       "flags": [
         "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "090-004324",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "ORCHARD CAPITAL LLC",
+      "grantee": "",
+      "amount": "75000.00",
+      "legal": "644 S YEARLING RD GLENCOE",
+      "prop_address": "644 YEARLING RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43213",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=090-004324&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 63
@@ -9393,6 +11781,31 @@
       "score": 63
     },
     {
+      "doc_num": "050-009778",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "HADDOX STEPHEN M; PALCICH VERONICA L",
+      "grantee": "",
+      "amount": "605000.00",
+      "legal": "HAMPTON CORNERS NORTH LAKEWOOD SECTION 5",
+      "prop_address": "5973 HAMPTON CRNRS N",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "4960 E DUBLIN GRANVILLE RD STE 400 COLUMBUS OH 43081-7651",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43081",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-009778&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "050-002079",
       "doc_type": "RENTAL",
       "filed": "11/30/2026",
@@ -9488,6 +11901,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-000322&UseSearch=no",
       "flags": [
         "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "053-000454",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "BASILONE MICHAEL J; BASILONE MARY M",
+      "grantee": "",
+      "amount": "549000.00",
+      "legal": "TARLTON MEADOWS WEST SECTION 2 PHASE 1",
+      "prop_address": "6759 CAT SINGER CIR SOUTH",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "5712 BOUCHER RD DUBLIN OH 43016-7348",
+      "mail_city": "Dublin",
+      "mail_state": "OH",
+      "mail_zip": "43016",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=053-000454&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
         "New this week"
       ],
       "score": 63
@@ -9643,6 +12081,31 @@
       "score": 63
     },
     {
+      "doc_num": "560-241443",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "GOGOLIN ASHLEY",
+      "grantee": "",
+      "amount": "368000.00",
+      "legal": "DAMEULY DRIVE HILLIARD GREEN",
+      "prop_address": "4908 DAMEULY DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "4908 DAMEULY DR HILLIARD OH 43026-7145",
+      "mail_city": "Hilliard",
+      "mail_state": "OH",
+      "mail_zip": "43026",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=560-241443&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "560-219501",
       "doc_type": "RENTAL",
       "filed": "12/02/2026",
@@ -9663,6 +12126,56 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=560-219501&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "560-219286",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "SEYMOUR TORREY; WHITIS BRETT",
+      "grantee": "",
+      "amount": "329900.00",
+      "legal": "CULVER DRIVE CROSS CREEK VILLAGE",
+      "prop_address": "2984 CULVER DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=560-219286&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "070-000459",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "STEIN EMMA; STEIN BRANDON",
+      "grantee": "",
+      "amount": "544000.00",
+      "legal": "1652 ANDOVER RD SUMMIT PLAIN",
+      "prop_address": "1652 ANDOVER RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43212",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=070-000459&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
         "New this week"
       ],
       "score": 63
@@ -9736,6 +12249,56 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=030-003323&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "030-000192",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "PARSONS JARROD GRANT; PARSONS LISA MARIE",
+      "grantee": "",
+      "amount": "846000.00",
+      "legal": "1461 WYANDOTTE RD WYANDOTTE PLACE",
+      "prop_address": "1461 WYANDOTTE RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43212",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=030-000192&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "070-000439",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "STAUFFER MICHAEL; STAUFFER CAMERON",
+      "grantee": "",
+      "amount": "1400000.00",
+      "legal": "2422 KENSINGTON DR UPPER ARLINGTON",
+      "prop_address": "2422 KENSINGTON DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43221",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=070-000439&UseSearch=no",
       "flags": [
         "Out-of-state owner",
         "New this week"
@@ -9818,6 +12381,31 @@
       "score": 63
     },
     {
+      "doc_num": "070-014475",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "HAWK PRESTON; CILENTI ELENA",
+      "grantee": "",
+      "amount": "325000.00",
+      "legal": "2827 REDDING RD LOT 1",
+      "prop_address": "2827 REDDING RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43221",
+      "mail_address": "3763 ATTUCKS DR POWELL OH 43065-6080",
+      "mail_city": "Powell",
+      "mail_state": "OH",
+      "mail_zip": "43065",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=070-014475&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "070-003181",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/02/2026",
@@ -9888,6 +12476,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=070-002177&UseSearch=no",
       "flags": [
         "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "070-009653",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "DUGGER GLEN A; FIRESTONE REBECCA L",
+      "grantee": "",
+      "amount": "865000.00",
+      "legal": "2897 PICKWICK DR BOWER ESTATES 12",
+      "prop_address": "2897 PICKWICK DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43221",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=070-009653&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
         "New this week"
       ],
       "score": 63
@@ -10043,6 +12656,31 @@
       "score": 63
     },
     {
+      "doc_num": "070-005809",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "LIFF AMANDA; WOODS MATTHEW",
+      "grantee": "",
+      "amount": "395000.00",
+      "legal": "SHREWSBURY RD RIVER RIDGE 14",
+      "prop_address": "2673 SHREWSBURY RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43221",
+      "mail_address": "2673 SHREWSBURY RD COLUMBUS OH 43221-1124",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43221",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=070-005809&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "070-004039",
       "doc_type": "ABSENTEE",
       "filed": "12/01/2026",
@@ -10118,6 +12756,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-131107",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "EOUTE ELIZABETH NICOLE; EOUTE PHILIP L",
+      "grantee": "",
+      "amount": "450000.00",
+      "legal": "BRENTFORD DR BRENTWOOD PARK 4",
+      "prop_address": "861 BRENTFORD DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43220",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-131107&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-134459",
       "doc_type": "LLC_CORP",
       "filed": "12/01/2026",
@@ -10186,6 +12849,31 @@
       "mail_state": "OH",
       "mail_zip": "43040",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-293207&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-291688",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "NELSON MARY K",
+      "grantee": "",
+      "amount": "343000.00",
+      "legal": "GRAND RESERVE AT HAYDENS CROSSING CONDOMINIUM I 20TH AMD",
+      "prop_address": "5577 TUMBLING CREEK DR 51",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43016",
+      "mail_address": "5577 TUMBLING CREEK DR DUBLIN OH 43016-4400",
+      "mail_city": "Dublin",
+      "mail_state": "OH",
+      "mail_zip": "43016",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-291688&UseSearch=no",
       "flags": [
         "No homestead exemption",
         "New this week"
@@ -11343,6 +14031,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-006305",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "OPAVA ANNA ELIZABETH",
+      "grantee": "",
+      "amount": "324166.00",
+      "legal": "430 CLINTON ST 31.25 X 110 FT",
+      "prop_address": "430 CLINTON ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43202",
+      "mail_address": "993 POLING DR COLUMBUS OH 43224-1938",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43224",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-006305&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-073270",
       "doc_type": "LLC_CORP",
       "filed": "12/01/2026",
@@ -11413,6 +14126,56 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-011734&UseSearch=no",
       "flags": [
         "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-060189",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "ALBASHA AUTO & MORE LLC",
+      "grantee": "",
+      "amount": "65000.00",
+      "legal": "22ND AVE WALDMER",
+      "prop_address": "TWENTY SECOND AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43211",
+      "mail_address": "127 PATRICIA DR BEAVER FALLS PA 15010-1165",
+      "mail_city": "Beaver Falls",
+      "mail_state": "PA",
+      "mail_zip": "15010",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-060189&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-060477",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "ALBASHA AUTO & MORE LLC",
+      "grantee": "",
+      "amount": "65000.00",
+      "legal": "1493 22ND AVE WALDEMERE",
+      "prop_address": "1493 TWENTY SECOND AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43211",
+      "mail_address": "PO BOX 30007 ALBUQUERQUE NM 87190-0007",
+      "mail_city": "Albuquerque",
+      "mail_state": "NM",
+      "mail_zip": "87190",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-060477&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 63
@@ -11511,6 +14274,31 @@
       "mail_state": "OH",
       "mail_zip": "43219",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-067174&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "020-002498",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "SPINNING TOP PROPERTIES LLC",
+      "grantee": "",
+      "amount": "195000.00",
+      "legal": "45 N GOULD RD J L DAVIS 1ST",
+      "prop_address": "45 N GOULD RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43209",
+      "mail_address": "45 N GOULD RD COLUMBUS OH 43209-1547",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43209",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=020-002498&UseSearch=no",
       "flags": [
         "LLC / corp owner",
         "New this week"
@@ -11718,6 +14506,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-277043",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "YOUSSEF YOUSSEF",
+      "grantee": "",
+      "amount": "311500.00",
+      "legal": "OLENTANGY POINT AND COVE CONDOMINIUM",
+      "prop_address": "3011 SUNSET DR F",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43202",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-277043&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-096042",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/03/2026",
@@ -11838,6 +14651,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-126996&UseSearch=no",
       "flags": [
         "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-072916",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "US BANK TRUST NATIONAL ASSOCIATION TTEE",
+      "grantee": "",
+      "amount": "144000.00",
+      "legal": "2624 OSCEOLA AVE ALMADA",
+      "prop_address": "2624 OSCEOLA AVE",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43211",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-072916&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 63
@@ -12068,6 +14906,56 @@
       "score": 63
     },
     {
+      "doc_num": "010-073596",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "STANHOPE EMILY DONNA",
+      "grantee": "",
+      "amount": "170000.00",
+      "legal": "1701 DUNEDIN RD KENMORE KNOLLS",
+      "prop_address": "1701 DUNEDIN RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43224",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-073596&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "130-000964",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "ALCAUTERS INVESTMENT GROUP LLC",
+      "grantee": "",
+      "amount": "125000.00",
+      "legal": "1748 AUDREY RD KENMORE KNOLLS",
+      "prop_address": "1748 AUDREY RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43224",
+      "mail_address": "3500 PARK CENTER DRIVE DAYTON OH 45414-2696",
+      "mail_city": "Dayton",
+      "mail_state": "OH",
+      "mail_zip": "45414",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=130-000964&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-207681",
       "doc_type": "LLC_CORP",
       "filed": "11/30/2026",
@@ -12118,6 +15006,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-085237",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "FADOS INVESTMENTS PROPERTIES LLC",
+      "grantee": "",
+      "amount": "230000.00",
+      "legal": "E JEFFREY PLC ZOOLAND",
+      "prop_address": "426 E JEFFREY PL",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43214",
+      "mail_address": "426 E JEFFREY PL COLUMBUS OH 43214-1825",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43214",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-085237&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-097411",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/01/2026",
@@ -12136,6 +15049,31 @@
       "mail_state": "OH",
       "mail_zip": "43224",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-097411&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-119961",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "LATHROP PATRICK M; LATHROP JACQUELINE L",
+      "grantee": "",
+      "amount": "310000.00",
+      "legal": "MARLAND DR NORTH MAIZE MEADOWS",
+      "prop_address": "1116 N MARLAND DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43224",
+      "mail_address": "3055 COLTSBRIDGE DR LEWIS CENTER OH 43035-7362",
+      "mail_city": "Lewis Center",
+      "mail_state": "OH",
+      "mail_zip": "43035",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-119961&UseSearch=no",
       "flags": [
         "No homestead exemption",
         "New this week"
@@ -12163,6 +15101,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-120217&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-125886",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "GUTIERRAEZ SANCHEZ MANUEL J",
+      "grantee": "",
+      "amount": "320000.00",
+      "legal": "PERSHING DR CLINTON ESTATES 5",
+      "prop_address": "4544 MIDVALE RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43224",
+      "mail_address": "222 W ADAMS ST STE 3150 CHICAGO IL 60606-5259",
+      "mail_city": "Chicago",
+      "mail_state": "IL",
+      "mail_zip": "60606",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-125886&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
         "New this week"
       ],
       "score": 63
@@ -12543,6 +15506,31 @@
       "score": 63
     },
     {
+      "doc_num": "025-013604",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "PHILLIPS RALPH LEWIS III; CHERNOFF HOLLIND",
+      "grantee": "",
+      "amount": "450000.00",
+      "legal": "CREEKSIDE GREEN CONDOMINIUM 4TH AMD",
+      "prop_address": "152 CREEKSIDE GREEN DR 15",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43230",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=025-013604&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "025-007212",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/02/2026",
@@ -12818,6 +15806,31 @@
       "score": 63
     },
     {
+      "doc_num": "025-008828",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "EVANS ANDREW DAVID TTEE",
+      "grantee": "",
+      "amount": "740000.00",
+      "legal": "272 N CROSSING CREEK CROSSING @ MCKENNA CREEK",
+      "prop_address": "272 N CROSSING CREEK",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43230",
+      "mail_address": "272 CROSSING CRK N COLUMBUS OH 43230-6108",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43230",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=025-008828&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "025-005735",
       "doc_type": "ABSENTEE",
       "filed": "12/01/2026",
@@ -12911,6 +15924,81 @@
       "mail_state": "CA",
       "mail_zip": "91768",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=025-011886&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "025-013164",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "BHALLA BEENA",
+      "grantee": "",
+      "amount": "240000.00",
+      "legal": "GAHANNA GROVE CONDOMINIUM 3RD AMD",
+      "prop_address": "1246 HALL LN 1504",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43230",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=025-013164&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-277776",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "EDWARDS CURTIS; EDWARDS MICHELLE",
+      "grantee": "",
+      "amount": "368000.00",
+      "legal": "COBBLESTONE AT THE PRESERVE CONDOMINIUM",
+      "prop_address": "4111 AUMBREY CT 35",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43054",
+      "mail_address": "734 GLACIER PASS WESTERVILLE OH 43081-1296",
+      "mail_city": "Westerville",
+      "mail_state": "OH",
+      "mail_zip": "43081",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-277776&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "170-000545",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "NIKIEMA MOUNIRATOU; ZONGO ALI",
+      "grantee": "",
+      "amount": "330000.00",
+      "legal": "6809 HAVENS RD DOGWOOD ACRES",
+      "prop_address": "6809 HAVENS RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43004",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=170-000545&UseSearch=no",
       "flags": [
         "Out-of-state owner",
         "New this week"
@@ -13043,6 +16131,56 @@
       "score": 63
     },
     {
+      "doc_num": "010-163437",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "EYE HOMES INC",
+      "grantee": "",
+      "amount": "200000.00",
+      "legal": "COGHILL DRIVE FOREST PARK EAST 13",
+      "prop_address": "1810 COGHILL DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43229",
+      "mail_address": "901 CORPORATE CENTER DR POMONA CA 91768-2642",
+      "mail_city": "Pomona",
+      "mail_state": "CA",
+      "mail_zip": "91768",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-163437&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-144591",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "VERDANT REAL ESTATE LLC",
+      "grantee": "",
+      "amount": "297500.00",
+      "legal": "4835 NORTHTOWNE BLVD NORTHLAND PK SEC 1",
+      "prop_address": "4835 NORTHTOWNE BL",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43229",
+      "mail_address": "2165 BRYTON DR POWELL OH 43065-9198",
+      "mail_city": "Powell",
+      "mail_state": "OH",
+      "mail_zip": "43065",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-144591&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-128701",
       "doc_type": "LLC_CORP",
       "filed": "12/01/2026",
@@ -13063,6 +16201,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-128701&UseSearch=no",
       "flags": [
         "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-134232",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "CLARKSON ANDREW",
+      "grantee": "",
+      "amount": "359900.00",
+      "legal": "FIRWOOD DR FOREST PARK 3",
+      "prop_address": "1504 FIRWOOD DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43229",
+      "mail_address": "2165 BRYTON DR POWELL OH 43065-9198",
+      "mail_city": "Powell",
+      "mail_state": "OH",
+      "mail_zip": "43065",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-134232&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
         "New this week"
       ],
       "score": 63
@@ -13118,6 +16281,56 @@
       "score": 63
     },
     {
+      "doc_num": "100-001224",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "RICHARDS LAUREN; RICHARDS MARK",
+      "grantee": "",
+      "amount": "513000.00",
+      "legal": "1046 MORNING ST PTS LOTS 44 45",
+      "prop_address": "1046 MORNING ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43085",
+      "mail_address": "1046 MORNING ST WORTHINGTON OH 43085-3107",
+      "mail_city": "Worthington",
+      "mail_state": "OH",
+      "mail_zip": "43085",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=100-001224&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "100-005373",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "REEVE LILLY KATHERINE",
+      "grantee": "",
+      "amount": "394900.00",
+      "legal": "225 ST PIERRE DR VILLE CHARMANTE COND",
+      "prop_address": "225 ST PIERRE 6-G",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43085",
+      "mail_address": "100 GLENCOE RD COLUMBUS OH 43214-3712",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43214",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=100-005373&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-155743",
       "doc_type": "NO_HOMESTEAD",
       "filed": "11/30/2026",
@@ -13163,6 +16376,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-242065&UseSearch=no",
       "flags": [
         "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "113-002327",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "IBRAHIM MOHAMED; MOHAMED NIMO",
+      "grantee": "",
+      "amount": "500000.00",
+      "legal": "MINERVA PARK PHASE 6",
+      "prop_address": "3084 HOWLER LN",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43231",
+      "mail_address": "3084 HOWLER LN COLUMBUS OH 43231-4412",
+      "mail_city": "Columbus",
+      "mail_state": "OH",
+      "mail_zip": "43231",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=113-002327&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
         "New this week"
       ],
       "score": 63
@@ -13668,6 +16906,31 @@
       "score": 63
     },
     {
+      "doc_num": "600-235354",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "THOME TINA MARIE",
+      "grantee": "",
+      "amount": "235000.00",
+      "legal": "5740 BLACK WALNUT DR BLENDON GROVE CONDO",
+      "prop_address": "5740 BLACK WALNUT DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43230",
+      "mail_address": "3558 COPTHORNE DR GALENA OH 43021-9558",
+      "mail_city": "Galena",
+      "mail_state": "OH",
+      "mail_zip": "43021",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=600-235354&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "600-208976",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/03/2026",
@@ -13713,6 +16976,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=545-262013&UseSearch=no",
       "flags": [
         "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "010-245428",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "CHAEL LUKE B; KIDD KENDALL N",
+      "grantee": "",
+      "amount": "540000.00",
+      "legal": "GOSSAMER COURT WEST ALBANY SEC 5",
+      "prop_address": "6399 GOSSAMER CT",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43081",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-245428&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
         "New this week"
       ],
       "score": 63
@@ -13768,6 +17056,31 @@
       "score": 63
     },
     {
+      "doc_num": "010-291724",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "PRIWER DAVID ALAN; PRIWER SANDRA WALDEN",
+      "grantee": "",
+      "amount": "562500.00",
+      "legal": "WOODS AT SUGAR RUN CONDOMINIUM 21ST AMD",
+      "prop_address": "5420 TATHWELL DR 43",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43054",
+      "mail_address": "5420 TATHWELL DR NEW ALBANY OH 43054-6026",
+      "mail_city": "New Albany",
+      "mail_state": "OH",
+      "mail_zip": "43054",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-291724&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "010-297860",
       "doc_type": "NO_HOMESTEAD",
       "filed": "12/01/2026",
@@ -13786,6 +17099,31 @@
       "mail_state": "OH",
       "mail_zip": "43086",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-297860&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "222-001496",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "THAKUR MANISH",
+      "grantee": "",
+      "amount": "1499000.00",
+      "legal": "NEW ALBANY COUNTRY CLUB SECTION 5",
+      "prop_address": "4289 VAUX LINK",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43054",
+      "mail_address": "4289 VAUX LINK NEW ALBANY OH 43054-9682",
+      "mail_city": "New Albany",
+      "mail_state": "OH",
+      "mail_zip": "43054",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=222-001496&UseSearch=no",
       "flags": [
         "No homestead exemption",
         "New this week"
@@ -13893,6 +17231,56 @@
       "score": 63
     },
     {
+      "doc_num": "212-001284",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "YOUNKER KATHRYN; FANTOZZI RONALD J",
+      "grantee": "",
+      "amount": "690000.00",
+      "legal": "COURTYARDS ON RIVERSIDE FINAL PLAT",
+      "prop_address": "6188 DEER CLIFF RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43017",
+      "mail_address": "6188 DEER CLIFF RD DUBLIN OH 43017-7656",
+      "mail_city": "Dublin",
+      "mail_state": "OH",
+      "mail_zip": "43017",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=212-001284&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "040-017047",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "KOONTZ JAYNE",
+      "grantee": "",
+      "amount": "400000.00",
+      "legal": "FARMSTEAD PHASE 4",
+      "prop_address": "6252 WINDCLIFF DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43123",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-017047&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "152-001587",
       "doc_type": "ABSENTEE",
       "filed": "12/01/2026",
@@ -13911,6 +17299,31 @@
       "mail_state": "TX",
       "mail_zip": "75019",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=152-001587&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "203-307295",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "THAKER YAGNESH; THAKER MANJARI",
+      "grantee": "",
+      "amount": "620000.00",
+      "legal": "SUGAR FARMS SECTION 2",
+      "prop_address": "1837 CAVOLO DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43026",
+      "mail_address": "PO BOX 9202 COPPELL TX 75019-9208",
+      "mail_city": "Coppell",
+      "mail_state": "TX",
+      "mail_zip": "75019",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=203-307295&UseSearch=no",
       "flags": [
         "Out-of-state owner",
         "New this week"
@@ -13968,6 +17381,31 @@
       "score": 63
     },
     {
+      "doc_num": "203-308233",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "FATHIMA RUBY",
+      "grantee": "",
+      "amount": "332990.00",
+      "legal": "MARINELLI DR E VILLAS AT RENNER PARK",
+      "prop_address": "1422 MARINELLI DR EAST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43228",
+      "mail_address": "550 POLARIS PKWY STE 200 WESTERVILLE OH 43082-7296",
+      "mail_city": "Westerville",
+      "mail_state": "OH",
+      "mail_zip": "43082",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=203-308233&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
       "doc_num": "203-308232",
       "doc_type": "RENTAL",
       "filed": "12/01/2026",
@@ -13988,6 +17426,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=203-308232&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "170-001956",
+      "doc_type": "NO_HOMESTEAD",
+      "filed": "12/04/2026",
+      "cat": "judgment",
+      "cat_label": "No Homestead – Possible Tax Issue",
+      "owner": "JOHNSON GREGORY A",
+      "grantee": "",
+      "amount": "1010000.00",
+      "legal": "DIXON ROAD R16 T1 1/4T1 7-6",
+      "prop_address": "1835 DIXON RD",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "43004",
+      "mail_address": "1835 DIXON RD BLACKLICK OH 43004-9447",
+      "mail_city": "Blacklick",
+      "mail_state": "OH",
+      "mail_zip": "43004",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=170-001956&UseSearch=no",
+      "flags": [
+        "No homestead exemption",
         "New this week"
       ],
       "score": 63
@@ -14188,6 +17651,31 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=610-347050&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 63
+    },
+    {
+      "doc_num": "040-018790",
+      "doc_type": "ABSENTEE",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "Absentee / Out-of-County Owner",
+      "owner": "MIRACLE MECHELLE LYNN; MIRACLE JOHN DAVID",
+      "grantee": "",
+      "amount": "589990.00",
+      "legal": "FARMSTEAD PHASE 7",
+      "prop_address": "0 HAWTHORNE PKWY",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "3940 OLYMPIC BLVD STE 400 ERLANGER KY 41018-1025",
+      "mail_city": "Erlanger",
+      "mail_state": "KY",
+      "mail_zip": "41018",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-018790&UseSearch=no",
+      "flags": [
+        "Out-of-state owner",
         "New this week"
       ],
       "score": 63
@@ -14493,6 +17981,31 @@
       "score": 60
     },
     {
+      "doc_num": "203-326578",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "MOHAMED SAHRA; MOHAMMED AHMED",
+      "grantee": "",
+      "amount": "583480.00",
+      "legal": "SUGAR FARMS SECTION 7 PART 1",
+      "prop_address": "6104 PISELLO DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=203-326578&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
       "doc_num": "220-002281",
       "doc_type": "RENTAL",
       "filed": "12/02/2026",
@@ -14536,6 +18049,31 @@
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-330871&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "010-330882",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "SAIF ISMAIL",
+      "grantee": "",
+      "amount": "355000.00",
+      "legal": "CLOVER RUN SECTION 2 PART 1",
+      "prop_address": "6212 TREFOIL ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=010-330882&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
         "New this week"
@@ -14593,6 +18131,31 @@
       "score": 60
     },
     {
+      "doc_num": "040-018349",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "BERNTHISEL COLETTE JUNE TTEE; BERNTHISEL JEFFREY THOMAS TTEE, ET. AL.",
+      "grantee": "",
+      "amount": "454576.00",
+      "legal": "COURTYARDS AT MULBERRY RUN SECTION 2",
+      "prop_address": "2059 DARILYN DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=040-018349&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
       "doc_num": "060-009912",
       "doc_type": "RENTAL",
       "filed": "12/03/2026",
@@ -14643,6 +18206,31 @@
       "score": 60
     },
     {
+      "doc_num": "222-005490",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "LI WEI; DENG JIE",
+      "grantee": "",
+      "amount": "666795.00",
+      "legal": "COURTYARDS AT HAINES CREEK PHASE 1",
+      "prop_address": "5559 WOOSTER DR",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=222-005490&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
       "doc_num": "222-005472",
       "doc_type": "RENTAL",
       "filed": "12/01/2026",
@@ -14668,6 +18256,31 @@
       "score": 60
     },
     {
+      "doc_num": "240-007060",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "ZAMBRANO FREDDY JESUS MARTINEZ; CAMPECHANO-MANZANO RUDY DEL CARMEN",
+      "grantee": "",
+      "amount": "301484.00",
+      "legal": "VILLAGES AT GALLOWAY PHASE 4",
+      "prop_address": "6416 SILVER CANOE WAY",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=240-007060&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
       "doc_num": "152-002265",
       "doc_type": "RENTAL",
       "filed": "12/03/2026",
@@ -14686,6 +18299,31 @@
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=152-002265&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "530-345703",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "MOKWENYE NELSON EMEKA; ENEH IJEOMA VIVAN",
+      "grantee": "",
+      "amount": "313200.00",
+      "legal": "CHATTERTON COMMONS LOT 21",
+      "prop_address": "0 CALVEYLEE LN",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=530-345703&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
         "New this week"
@@ -14738,6 +18376,131 @@
       "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-012692&UseSearch=no",
       "flags": [
         "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "050-012693",
+      "doc_type": "RENTAL",
+      "filed": "12/04/2026",
+      "cat": "lien",
+      "cat_label": "Non-Owner-Occupied Rental",
+      "owner": "STEPHENS KENT L; STEPHENS LINDA D",
+      "grantee": "",
+      "amount": "765539.00",
+      "legal": "COURTYARDS AT CARR FARMS SECTION 4",
+      "prop_address": "5731 WINONA LN",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=050-012693&UseSearch=no",
+      "flags": [
+        "Non-owner-occupied",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "240-007235",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "FISCHER HOMES COLUMBUS II LLC",
+      "grantee": "",
+      "amount": "280000.00",
+      "legal": "GALLOWAY EAST PHASE 1",
+      "prop_address": "6237 SEAVEY ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=240-007235&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "240-007236",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "FISCHER HOMES COLUMBUS II LLC",
+      "grantee": "",
+      "amount": "280000.00",
+      "legal": "GALLOWAY EAST PHASE 1",
+      "prop_address": "6231 SEAVEY ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=240-007236&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "240-007237",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "FISCHER HOMES COLUMBUS II LLC",
+      "grantee": "",
+      "amount": "280000.00",
+      "legal": "GALLOWAY EAST PHASE 1",
+      "prop_address": "6223 SEAVEY ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=240-007237&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "240-007238",
+      "doc_type": "LLC_CORP",
+      "filed": "12/04/2026",
+      "cat": "pre_foreclosure",
+      "cat_label": "LLC / Corp Owner",
+      "owner": "FISCHER HOMES COLUMBUS II LLC",
+      "grantee": "",
+      "amount": "280000.00",
+      "legal": "GALLOWAY EAST PHASE 1",
+      "prop_address": "6217 SEAVEY ST",
+      "prop_city": "Columbus",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "OH",
+      "mail_zip": "",
+      "clerk_url": "https://property.franklincountyauditor.com/_web/datalets/datalet.aspx?pin=240-007238&UseSearch=no",
+      "flags": [
+        "LLC / corp owner",
         "New this week"
       ],
       "score": 60
