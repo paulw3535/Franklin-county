@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-12T22:52:09.861893Z",
+  "fetched_at": "2026-12-13T22:29:02.335569Z",
   "source": "Franklin County Auditor GIS",
   "date_range": {
-    "from": "12/05/2026",
-    "to": "12/12/2026"
+    "from": "12/06/2026",
+    "to": "12/13/2026"
   },
   "total": 1321,
   "with_address": 1320,
